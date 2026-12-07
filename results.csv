@@ -1,0 +1,3 @@
+Model,QWK,Accuracy,Macro F1,Parameters (M),Size (MB),"Inference ms/image (cuda, batch 1)"
+ResNet50,0.865,0.751,0.602,23.5,94.4,8.5
+MobileNetV2,0.862,0.778,0.633,2.2,9.2,6.9
